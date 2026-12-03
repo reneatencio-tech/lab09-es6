@@ -116,3 +116,9 @@ obtener un codigo mas organizado, legible y modular,
 conservando los resultados originales del programa.
 
 Proyecto academico - TECSUP 2026.
+
+## Demostracion en vivo
+
+- [Ver parte guiada del Laboratorio 09](https://reneatencio-tech.github.io/lab09-es6/)
+
+- [Ver tarea individual - Reporte de calificaciones](https://reneatencio-tech.github.io/lab09-es6/tarea/)
